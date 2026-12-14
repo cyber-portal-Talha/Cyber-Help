@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+<defs>
+ <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1120 410) rotate(90) scale(480 560)" gradientUnits="userSpaceOnUse"><stop stop-color="#08C8F4" stop-opacity=".22"/><stop offset=".58" stop-color="#0879C5" stop-opacity=".09"/><stop offset="1" stop-color="#071321" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ring" x1="730" y1="170" x2="1490" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#29E2F4" stop-opacity=".8"/><stop offset="1" stop-color="#2787F5" stop-opacity=".08"/></linearGradient>
+ <linearGradient id="line" x1="820" y1="210" x2="1530" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#36E6F5" stop-opacity=".7"/><stop offset="1" stop-color="#3D83FF" stop-opacity=".08"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#080d19" stop-opacity=".95"/><stop offset=".42" stop-color="#080d19" stop-opacity=".55"/><stop offset="1" stop-color="#080d19" stop-opacity=".08"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#38DDF2" fill-opacity=".7"/></pattern>
+ <clipPath id="globeClip"><circle cx="1170" cy="405" r="260"/></clipPath>
+</defs>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<g opacity=".6" stroke="#1C9ACB" stroke-opacity=".32" stroke-width="1.4">
+ <path d="M740 170H930L1000 240H1240L1320 160H1530"/><path d="M790 760H990L1070 680H1310L1390 760H1580"/>
+ <path d="M980 90V190L1040 250V330"/><path d="M1460 210V300L1510 350V520"/>
+ <path d="M850 560H940L1000 620H1130"/><path d="M1370 590H1470L1540 660"/>
+</g>
+<g stroke="url(#line)" stroke-width="2" opacity=".72">
+ <circle cx="1170" cy="405" r="300"/><circle cx="1170" cy="405" r="340" stroke-dasharray="5 14" opacity=".65"/>
+ <ellipse cx="1170" cy="405" rx="360" ry="145" transform="rotate(-23 1170 405)"/>
+ <ellipse cx="1170" cy="405" rx="360" ry="145" transform="rotate(31 1170 405)" opacity=".55"/>
+</g>
+<circle cx="1170" cy="405" r="260" fill="#071B2A" fill-opacity=".42" stroke="#36DFF3" stroke-opacity=".65" stroke-width="2"/>
+<g clip-path="url(#globeClip)" opacity=".9">
+ <circle cx="1170" cy="405" r="260" fill="url(#dots)" opacity=".55"/>
+ <g stroke="#2CD8F1" stroke-opacity=".42" stroke-width="1.3">
+  <ellipse cx="1170" cy="405" rx="105" ry="260"/><ellipse cx="1170" cy="405" rx="190" ry="260"/>
+  <ellipse cx="1170" cy="405" rx="260" ry="90"/><ellipse cx="1170" cy="405" rx="260" ry="175"/>
+  <path d="M910 405H1430M925 315H1415M925 495H1415"/>
+ </g>
+ <path d="M980 250L1040 275L1060 340L1020 380L1040 445L995 500L1015 560M1190 150L1160 230L1205 280L1180 340L1230 400L1200 465L1250 530M1330 260L1280 300L1300 365L1360 410L1320 470L1350 540" stroke="#2CE0F4" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g fill="#4BE8F6">
+ <circle cx="1170" cy="105" r="5"/><circle cx="1470" cy="405" r="5"/><circle cx="870" cy="405" r="5"/><circle cx="1170" cy="705" r="5"/>
+ <circle cx="1000" cy="180" r="4"/><circle cx="1390" cy="220" r="4"/><circle cx="940" cy="650" r="4"/><circle cx="1450" cy="650" r="4"/>
+</g>
+<g transform="translate(1100 345)" opacity=".92">
+ <path d="M70 0L135 24V83C135 128 108 164 70 184C32 164 5 128 5 83V24L70 0Z" fill="#071827" fill-opacity=".78" stroke="#39E1F2" stroke-width="4"/>
+ <path d="M48 87V72C48 59 58 49 70 49C82 49 92 59 92 72V87M40 87H100V126H40V87Z" stroke="#52EAF5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="70" cy="105" r="5" fill="#52EAF5"/>
+</g>
+<g stroke="#2DDCF2" stroke-width="2" opacity=".65">
+ <path d="M670 300H790L840 350H900"/><path d="M720 520H820L880 460H930"/><path d="M1310 110H1410L1470 170H1560"/>
+ <path d="M1340 740H1440L1490 690H1580"/>
+</g>
+<g fill="#36DFF3" opacity=".7">
+ <circle cx="670" cy="300" r="4"/><circle cx="720" cy="520" r="4"/><circle cx="1560" cy="170" r="4"/><circle cx="1580" cy="740" r="4"/>
+</g>
+<rect width="1600" height="900" fill="url(#fade)"/>
+</svg>
